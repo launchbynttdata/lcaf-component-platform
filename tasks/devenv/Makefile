@@ -1,4 +1,3 @@
-export
 OS := $(shell uname -s)
 
 DOCKER ?= docker
